@@ -69,7 +69,7 @@ Currently focused on building scalable backend services using Java, Spring Boot,
 ## 📈 Professional Snapshot
 
 ```text
-Experience        : 6+ Years
+Experience        : 8+ Years
 Current Role      : Senior Java Backend Engineer
 Domains           : Banking, SaaS, Retail, GolfTech
 Architecture      : Monolith & Microservices
